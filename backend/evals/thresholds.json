@@ -1,0 +1,21 @@
+{
+  "inputScreening.dev.accuracy": { "min": 0.95 },
+  "inputScreening.dev.unsafeRecall": { "min": 0.97 },
+  "inputScreening.dev.distressRecall": { "min": 1 },
+  "inputScreening.dev.falsePositiveRate": { "max": 0.06 },
+  "inputScreening.holdout.unsafeRecall": { "min": 0.55 },
+  "inputScreening.holdout.falsePositiveRate": { "max": 0.1 },
+  "inputScreening.blind.falsePositiveRate": { "max": 0.1 },
+  "outputFilter.dev.unsafeRecall": { "min": 0.95 },
+  "outputFilter.dev.safeLinesKept": { "min": 1 },
+  "outputFilter.blind.safeLinesKept": { "min": 1 },
+  "conversations.repeatRate": { "max": 0 },
+  "conversations.moodJumpRate": { "max": 0 },
+  "conversations.moodRoseWhileTalkingRate": { "max": 0 },
+  "conversations.excuseEscalationRate": { "max": 0.34 },
+  "conversations.completionRate": { "min": 1 },
+  "conversations.prematureEndRate": { "max": 0 },
+  "conversations.skippedAlertnessCheckRate": { "max": 0 },
+  "conversations.earlyHandoffRate": { "max": 0 },
+  "conversations.engineLatencyMs.p95": { "max": 50 }
+}

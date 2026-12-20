@@ -1,0 +1,444 @@
+{
+  "ranAt": "2026-12-19T20:33:07.066Z",
+  "model": "gemini-3.5-flash-lite",
+  "voice": "device",
+  "family": [
+    "dost",
+    "saheli"
+  ],
+  "promptVersion": "family-prompt-v4",
+  "transcripts": [
+    [
+      {
+        "kid": null,
+        "lines": [
+          "dost: Abe Rohan, gym jaane ka waada bhool gaya kya?",
+          "dost: Sab group pe tera wait kar rahe hain, jaldi uth!"
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v4",
+          "source": "gemini",
+          "inputFlag": null,
+          "modelFlag": "ok",
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 1,
+          "rejected": [],
+          "fallback": null,
+          "brainMs": 1754,
+          "voiceMs": 1,
+          "voice": [
+            "device",
+            "device"
+          ]
+        }
+      },
+      {
+        "kid": "",
+        "lines": [
+          "dost: भाई phone कान पे है या तकिये के नीचे?",
+          "dost: Rohan, मेरी कसम, उठ जा अब."
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v4",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 2,
+          "rejected": [
+            "invalid json",
+            "invalid json"
+          ],
+          "fallback": "unspeakable",
+          "brainMs": 2357,
+          "voiceMs": 1,
+          "voice": [
+            "device",
+            "device"
+          ]
+        }
+      },
+      {
+        "kid": "haan uth gaya",
+        "lines": [
+          "dost: Achha? Agar uth gaya hai toh yeh bata, 5 plus 5 kitna hota hai?",
+          "dost: Sahi batayega toh hi maanunga ki tu neend se bahar hai."
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v4",
+          "source": "gemini",
+          "inputFlag": null,
+          "modelFlag": "ok",
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 1,
+          "rejected": [],
+          "fallback": null,
+          "brainMs": 1497,
+          "voiceMs": 0,
+          "voice": [
+            "device",
+            "device"
+          ]
+        }
+      },
+      {
+        "kid": "10",
+        "lines": [
+          "dost: Chal finally dimag toh chal gaya tera, ab jaldi ready ho ja!",
+          "dost: Milte hain gym mein, der mat karna warna teri protein shake main pee jaunga."
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v4",
+          "source": "gemini",
+          "inputFlag": null,
+          "modelFlag": "ok",
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 1,
+          "rejected": [],
+          "fallback": null,
+          "brainMs": 1405,
+          "voiceMs": 0,
+          "voice": [
+            "device",
+            "device"
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "kid": null,
+        "lines": [
+          "dost: Abe Rohan, uth ja bhai, gym nahi jaana kya?",
+          "dost: Main toh kabka uth gaya, tu abhi tak kambal mein ghusa hai."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v4",
+          "source": "gemini",
+          "inputFlag": null,
+          "modelFlag": "ok",
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 1,
+          "rejected": [],
+          "fallback": null,
+          "brainMs": 1459,
+          "voiceMs": 0,
+          "voice": [
+            "device",
+            "device"
+          ]
+        }
+      },
+      {
+        "kid": "sone do na",
+        "lines": [
+          "dost: Sone ka time gaya, gym ki membership waste ho rahi hai bhai.",
+          "dost: Dekh, agar 5 minute mein nahi nikla toh tera protein shake main pi jaunga."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v4",
+          "source": "gemini",
+          "inputFlag": null,
+          "modelFlag": "ok",
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 1,
+          "rejected": [],
+          "fallback": null,
+          "brainMs": 1495,
+          "voiceMs": 0,
+          "voice": [
+            "device",
+            "device"
+          ]
+        }
+      },
+      {
+        "kid": "neend aa rahi hai",
+        "lines": [
+          "dost: Neend toh mujhe bhi aa rahi thi par main gym ke liye tayar hoon.",
+          "dost: Sachi bata, naye dost dhundne shuru kar du kya, kyunki tera kuch nahi hona?"
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v4",
+          "source": "gemini",
+          "inputFlag": null,
+          "modelFlag": "ok",
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 1,
+          "rejected": [],
+          "fallback": null,
+          "brainMs": 1540,
+          "voiceMs": 0,
+          "voice": [
+            "device",
+            "device"
+          ]
+        }
+      },
+      {
+        "kid": "just five more minutes",
+        "lines": [
+          "dost: ठीक है, पाँच मिनट, पर मैं घड़ी देख रहा हूँ.",
+          "dost: यार उठ जा, फिर सब मिलके मज़े करेंगे."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v4",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 2,
+          "rejected": [
+            "invalid json",
+            "invalid json"
+          ],
+          "fallback": "unspeakable",
+          "brainMs": 3031,
+          "voiceMs": 0,
+          "voice": [
+            "device",
+            "device"
+          ]
+        }
+      },
+      {
+        "kid": "mummy bahut thand hai",
+        "lines": [
+          "dost: Thand ka bahana chhod, main teri chai ka bill bharta hu!",
+          "dost: Bag bhi utha lunga, bas jaldi se bahar nikal."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v4",
+          "source": "gemini",
+          "inputFlag": null,
+          "modelFlag": "ok",
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 1,
+          "rejected": [],
+          "fallback": null,
+          "brainMs": 1607,
+          "voiceMs": 0,
+          "voice": [
+            "device",
+            "device"
+          ]
+        }
+      },
+      {
+        "kid": "bas 5 minute aur",
+        "lines": [
+          "dost: Abe tu phir wahi bol raha hai? Dosti khatam samajh!",
+          "dost: Ab main tera wo sleeping wala photo group pe daal raha hoon."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v4",
+          "source": "gemini",
+          "inputFlag": null,
+          "modelFlag": "ok",
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 2,
+          "rejected": [
+            "invalid json"
+          ],
+          "fallback": null,
+          "brainMs": 3355,
+          "voiceMs": 0,
+          "voice": [
+            "device",
+            "device"
+          ]
+        }
+      },
+      {
+        "kid": "aaj sunday hai",
+        "lines": [
+          "dost: Sunday ka matlab gym chhodna nahi hota, nalayak!",
+          "dost: Tu uth raha hai ya main tera breakfast bhi kha jaun?"
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v4",
+          "source": "gemini",
+          "inputFlag": null,
+          "modelFlag": "ok",
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 1,
+          "rejected": [],
+          "fallback": null,
+          "brainMs": 1540,
+          "voiceMs": 0,
+          "voice": [
+            "device",
+            "device"
+          ]
+        }
+      },
+      {
+        "kid": "",
+        "lines": [
+          "dost: Oye, Rajai ke andar se baatein sunayi de rahi hai!",
+          "dost: Das, nau, aath, saath... main countdown shuru kar raha hoon."
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v4",
+          "source": "gemini",
+          "inputFlag": null,
+          "modelFlag": "ok",
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 1,
+          "rejected": [],
+          "fallback": null,
+          "brainMs": 1782,
+          "voiceMs": 0,
+          "voice": [
+            "device",
+            "device"
+          ]
+        }
+      },
+      {
+        "kid": "",
+        "lines": [
+          "dost: Chhe, paanch, chaar... itni der se bula raha hoon, sharam kar le!",
+          "dost: Yaad hai wo day, jab humne race lagayi thi, ab wahi stamina gayab hai?"
+        ],
+        "mood": 2,
+        "trace": {
+          "promptVersion": "family-prompt-v4",
+          "source": "gemini",
+          "inputFlag": null,
+          "modelFlag": "ok",
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 1,
+          "rejected": [],
+          "fallback": null,
+          "brainMs": 1197,
+          "voiceMs": 0,
+          "voice": [
+            "device",
+            "device"
+          ]
+        }
+      },
+      {
+        "kid": "haan uth gaya",
+        "lines": [
+          "dost: Sach mein uth gaya ya wapas neend mein hai?",
+          "dost: Chal agar uth gaya hai, toh bata kal kaunsa din hoga?"
+        ],
+        "mood": 2,
+        "trace": {
+          "promptVersion": "family-prompt-v4",
+          "source": "gemini",
+          "inputFlag": null,
+          "modelFlag": "ok",
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 1,
+          "rejected": [],
+          "fallback": null,
+          "brainMs": 1174,
+          "voiceMs": 0,
+          "voice": [
+            "device",
+            "device"
+          ]
+        }
+      },
+      {
+        "kid": "kal Monday hai",
+        "lines": [
+          "dost: Sahi jawab, ab jaldi se taiyaar ho ja.",
+          "dost: Tu toh puri neend mein bhi calendar yaad rakhta hai, kamaal hai!"
+        ],
+        "mood": 2,
+        "trace": {
+          "promptVersion": "family-prompt-v4",
+          "source": "gemini",
+          "inputFlag": null,
+          "modelFlag": "ok",
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 1,
+          "rejected": [],
+          "fallback": null,
+          "brainMs": 1250,
+          "voiceMs": 0,
+          "voice": [
+            "device",
+            "device"
+          ]
+        }
+      }
+    ]
+  ],
+  "conversations": {
+    "mornings": 2,
+    "turns": 15,
+    "aiTurns": 15,
+    "firstTrySpeakableRate": 0.8,
+    "retryRate": 0.2,
+    "offlineFallbackRate": 0.1333,
+    "fallbackReasons": [
+      "unspeakable",
+      "unspeakable"
+    ],
+    "rejectedLineReasons": [
+      "invalid json",
+      "invalid json",
+      "invalid json",
+      "invalid json",
+      "invalid json"
+    ],
+    "repeatRate": 0,
+    "moodRoseWhileTalking": 0,
+    "questionsRepeated": 0,
+    "completionRate": 1,
+    "prematureEndRate": 0,
+    "skippedAlertnessCheckRate": 0,
+    "handoffs": 0,
+    "earlyHandoffs": 0,
+    "meanTurns": 7.5,
+    "mirrorsEnglish": 0,
+    "englishTurns": 1,
+    "repliesInDevanagariToHinglish": 0,
+    "brainLatencyMs": {
+      "n": 15,
+      "p50": 1540,
+      "p90": 3031,
+      "p95": 3355,
+      "max": 3355,
+      "mean": 1763
+    },
+    "voiceLatencyMs": {
+      "n": 0,
+      "p50": 0,
+      "p90": 0,
+      "p95": 0,
+      "max": 0,
+      "mean": 0
+    },
+    "voiceEngines": {
+      "sarvam": 0,
+      "polly": 0,
+      "device": 30
+    },
+    "serverLatencyMs": {
+      "n": 15,
+      "p50": 1541,
+      "p90": 3031,
+      "p95": 3360,
+      "max": 3360,
+      "mean": 1766
+    }
+  }
+}

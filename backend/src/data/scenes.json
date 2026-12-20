@@ -1,0 +1,50 @@
+{
+ "SCENES": [
+  "Mummy is making aloo paratha and the ghee is already hot.",
+  "There is a power cut, the geyser is off and mummy is boiling water on the gas.",
+  "Guests (mausi and her kids) are arriving at 10, the house must be ready.",
+  "The doodhwala just rang the bell and nobody went down.",
+  "Papa already went for his morning walk and came back.",
+  "It's foggy outside and mummy has kept the kid's sweater on the heater.",
+  "The kid's phone alarm has been ringing for ten minutes and mummy is irritated by it.",
+  "Mummy made the kid's favourite poha but it is getting cold.",
+  "The neighbour aunty is visiting and can hear everything.",
+  "The maid is waiting to clean the kid's room."
+ ],
+ "MOVES": [
+  "ask a small question about last night (when did they sleep, what were they watching)",
+  "offer a tiny reward (favourite breakfast, extra pocket money, permission for something)",
+  "make a small deal with a clear deadline, then hold them to it",
+  "remind them of the reason they set this alarm and what happens if they are late",
+  "switch on the light or open the curtains and say so",
+  "pull the rajai off a little and say so",
+  "use the scene in the house this morning",
+  "lovingly tease them about something they said earlier in this conversation",
+  "count down out loud",
+  "be emotional for a moment (worried about their health, their future)",
+  "praise any small step they take (sitting up, opening eyes)",
+  "mention what the other family members are already doing this morning"
+ ],
+ "FRIEND_SCENES": [
+  "The friend is already standing outside the kid's building in the cold, waiting with two cups of cutting chai.",
+  "The whole friend group is on the way to the plan and the group chat is blowing up asking where the kid is.",
+  "The friend got up early for once and will never let the kid forget it.",
+  "The friend is at the gym already and is sending gym selfies to make the kid jealous.",
+  "The friend is at the kid's favourite chai-maggi stall and threatens to finish both plates.",
+  "The friend booked the cab for both of them and the driver is already two minutes away.",
+  "It's foggy outside and the friend is describing how amazing the winter morning looks.",
+  "The friend has a ridiculous story from last night that they will only tell once the kid is up."
+ ],
+ "FRIEND_MOVES": [
+  "roast them about something they said earlier in this conversation",
+  "bring up a funny shared memory or running joke (invent a light, harmless one)",
+  "hype the plan for today and how much fun they will miss",
+  "count down dramatically like a game show host",
+  "do a fake news report about the kid's sleeping",
+  "offer a deal (you'll buy the chai, you'll carry their bag)",
+  "pretend to be offended and threaten to find a new best friend",
+  "mention what the rest of the gang is already doing",
+  "praise any tiny progress over the top (sitting up, opening eyes)",
+  "use what is going on this morning on your side"
+ ]
+}

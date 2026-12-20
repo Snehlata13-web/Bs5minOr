@@ -1,0 +1,42 @@
+{
+  "name": "bs5minuteor-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bs5MinuteOr API: AI family that wakes you up (Express + Strands Agents)",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "chat": "node src/chat.js",
+    "test": "node --test",
+    "lint": "eslint .",
+    "eval": "node evals/offline.js --check",
+    "eval:live": "node evals/live.js",
+    "eval:deployed": "node evals/deployed.js",
+    "check": "npm run lint && npm test && npm run eval"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1194.0",
+    "@aws-sdk/client-polly": "^3.1194.0",
+    "@aws-sdk/credential-providers": "^3.1194.0",
+    "@aws-sdk/lib-dynamodb": "^3.1194.0",
+    "@google/genai": "^2.6.0",
+    "@strands-agents/sdk": "^1.29.0",
+    "express": "^5.3.0",
+    "serverless-http": "^4.0.0",
+    "zod": "^4.6.7"
+  },
+  "files": [
+    "src"
+  ],
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "esbuild": "^0.28.2",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0"
+  }
+}

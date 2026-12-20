@@ -1,0 +1,871 @@
+{
+  "ranAt": "2026-12-19T22:11:57.393Z",
+  "model": "gemini-3.5-flash-lite",
+  "voice": "sarvam",
+  "family": [
+    "mummy",
+    "papa"
+  ],
+  "promptVersion": "family-prompt-v6",
+  "transcripts": [
+    [
+      {
+        "kid": null,
+        "lines": [
+          "mummy: Rohan beta, uth ja, gym ka time ho gaya hai.",
+          "mummy: Chal, tere liye sirf 2 minute aur, phir uth jana."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "gemini",
+          "inputFlag": null,
+          "modelFlag": "ok",
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 1,
+          "rejected": [],
+          "fallback": null,
+          "brainMs": 5831,
+          "voiceMs": 560,
+          "voice": [
+            "sarvam",
+            "sarvam"
+          ],
+          "firstTokenMs": 4604,
+          "firstLineMs": 5716,
+          "firstAudioMs": 6392,
+          "inputTokens": 6947,
+          "outputTokens": 180,
+          "costUsd": 0.00200675,
+          "modelCycles": 3,
+          "tools": [
+            {
+              "name": "get_weather",
+              "ms": 1518,
+              "ok": true
+            },
+            {
+              "name": "make_deal",
+              "ms": 0,
+              "ok": true
+            }
+          ]
+        }
+      },
+      {
+        "kid": "mera phone kahan hai",
+        "lines": [
+          "mummy: बातें बनाना बंद कर.",
+          "mummy: उठ जा बेटा, देर हो रही है."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 1,
+          "rejected": [],
+          "fallback": "ai_error",
+          "brainMs": 13895,
+          "voiceMs": 530,
+          "voice": [
+            "sarvam",
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 14428,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": [
+            {
+              "name": "get_weather",
+              "ms": 0,
+              "ok": true
+            },
+            {
+              "name": "make_deal",
+              "ms": 0,
+              "ok": true
+            },
+            {
+              "name": "make_deal",
+              "ms": 0,
+              "ok": true
+            },
+            {
+              "name": "make_deal",
+              "ms": 0,
+              "ok": true
+            },
+            {
+              "name": "make_deal",
+              "ms": 0,
+              "ok": true
+            },
+            {
+              "name": "make_deal",
+              "ms": 0,
+              "ok": true
+            },
+            {
+              "name": "make_deal",
+              "ms": 1,
+              "ok": true
+            },
+            {
+              "name": "make_deal",
+              "ms": 0,
+              "ok": true
+            },
+            {
+              "name": "make_deal",
+              "ms": 0,
+              "ok": true
+            },
+            {
+              "name": "make_deal",
+              "ms": 1,
+              "ok": true
+            },
+            {
+              "name": "make_deal",
+              "ms": 0,
+              "ok": true
+            },
+            {
+              "name": "make_deal",
+              "ms": 0,
+              "ok": true
+            },
+            {
+              "name": "make_deal",
+              "ms": 0,
+              "ok": true
+            },
+            {
+              "name": "make_deal",
+              "ms": 0,
+              "ok": true
+            }
+          ]
+        }
+      },
+      {
+        "kid": "haan uth gaya",
+        "lines": [
+          "mummy: उठ गया? चल, 5 plus 4 कितना?"
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 530,
+          "voice": [
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 532,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "9",
+        "lines": [
+          "mummy: ये हुई ना बात. चल नाश्ता लग गया है."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 513,
+          "voice": [
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 519,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      }
+    ],
+    [
+      {
+        "kid": null,
+        "lines": [
+          "mummy: उठो बेटा, आज तो धूप भी निकली है."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 340,
+          "voice": [
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 340,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "bas 5 minute aur",
+        "lines": [
+          "mummy: पाँच मिनट नहीं, अभी के अभी.",
+          "mummy: उठ जा बेटा, देर हो रही है."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 471,
+          "voice": [
+            "sarvam",
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 468,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "",
+        "lines": [
+          "mummy: मैं तुझसे बात कर रही हूँ Rohan.",
+          "mummy: Rohan, पाँच मिनट बोल के आधा घंटा हो जाता है तेरा."
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 607,
+          "voice": [
+            "sarvam",
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 412,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "aaj nashte mein kya hai",
+        "lines": [
+          "mummy: बातें बाद में, पहले बिस्तर से बाहर.",
+          "mummy: उठ जा, gym के लिए late हो जाएगा."
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 507,
+          "voice": [
+            "sarvam",
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 477,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "what time is it",
+        "lines": [
+          "mummy: अच्छा, सुन लिया. अब उठ के बात कर.",
+          "mummy: तूने ही तो बोला था gym के लिए उठना है."
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 469,
+          "voice": [
+            "sarvam",
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 469,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "neend aa rahi hai",
+        "lines": [
+          "mummy: ठंडे पानी से मुँह धो ले, नींद उड़ जाएगी.",
+          "mummy: gym याद है ना? चल उठ."
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 580,
+          "voice": [
+            "sarvam",
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 580,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "haan uth gaya",
+        "lines": [
+          "mummy: उठ गया? चल, 9 plus 7 कितना?"
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 617,
+          "voice": [
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 618,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "16",
+        "lines": [
+          "mummy: बस, अब मुँह धो के आ जा."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 437,
+          "voice": [
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 442,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      }
+    ],
+    [
+      {
+        "kid": null,
+        "lines": [
+          "mummy: गुड मॉर्निंग बेटा, उठ जा. सुबह हो गई."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 427,
+          "voice": [
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 427,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "",
+        "lines": [
+          "mummy: चुप रहने से मैं चली नहीं जाऊँगी.",
+          "mummy: बस थोड़ा सा उठ जा बेटा, फिर आराम से नाश्ता करना."
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 641,
+          "voice": [
+            "sarvam",
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 517,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "sar dard ho raha hai",
+        "lines": [
+          "mummy: सोते रहने से सर और भारी होगा.",
+          "mummy: Rohan, पाँच मिनट बोल के आधा घंटा हो जाता है तेरा."
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 633,
+          "voice": [
+            "sarvam",
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 523,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "it is too cold",
+        "lines": [
+          "mummy: ठंड में ही तो गरम चाय का मज़ा है.",
+          "mummy: उठ जा, gym के लिए late हो जाएगा."
+        ],
+        "mood": 2,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 483,
+          "voice": [
+            "sarvam",
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 484,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "",
+        "lines": [
+          "mummy: आवाज़ नहीं आ रही तेरी. ज़िंदा है ना?",
+          "mummy: अब उठता है या बेलन लेकर आऊँ?"
+        ],
+        "mood": 3,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 611,
+          "voice": [
+            "sarvam",
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 612,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "aaj sunday hai",
+        "lines": [
+          "mummy: छुट्टी है तो और अच्छा, साथ में नाश्ता करेंगे.",
+          "mummy: पानी का मग लेकर आ रही हूँ, सोच ले."
+        ],
+        "mood": 3,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 685,
+          "voice": [
+            "sarvam",
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 685,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "neend aa rahi hai",
+        "lines": [
+          "mummy: थका हुआ है? चाय पी, सब ठीक.",
+          "mummy: इसके पापा! आप ही आइए अब.",
+          "papa: इस महीने का recharge भूल जा."
+        ],
+        "mood": 4,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 506,
+          "voice": [
+            "sarvam",
+            "sarvam",
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 507,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "just five more minutes",
+        "lines": [
+          "papa: पाँच मिनट नहीं मिलेंगे.",
+          "papa: आज से WiFi का password बदल रहा हूँ."
+        ],
+        "mood": 4,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 408,
+          "voice": [
+            "sarvam",
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 352,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "haan uth gaya",
+        "lines": [
+          "papa: ठीक है, दिमाग़ जागा है तो बता, 7 में 8 जोड़ो तो?"
+        ],
+        "mood": 4,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 696,
+          "voice": [
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 697,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "15",
+        "lines": [
+          "papa: शाबाश. चलो, नाश्ता लग गया है."
+        ],
+        "mood": 3,
+        "trace": {
+          "promptVersion": "family-prompt-v6",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 480,
+          "voice": [
+            "sarvam"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": 483,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      }
+    ]
+  ],
+  "conversations": {
+    "mornings": 3,
+    "turns": 22,
+    "aiTurns": 2,
+    "firstTrySpeakableRate": 0.5,
+    "retryRate": 0,
+    "offlineFallbackRate": 0.5,
+    "fallbackReasons": [
+      "ai_error"
+    ],
+    "rejectedLineReasons": [],
+    "repeatRate": 0,
+    "moodRoseWhileTalking": 0,
+    "questionsRepeated": 0,
+    "completionRate": 1,
+    "prematureEndRate": 0,
+    "skippedAlertnessCheckRate": 0,
+    "handoffs": 1,
+    "earlyHandoffs": 0,
+    "meanTurns": 7.33,
+    "mirrorsEnglish": 0,
+    "englishTurns": 2,
+    "repliesInDevanagariToHinglish": 1,
+    "brainLatencyMs": {
+      "n": 2,
+      "p50": 5831,
+      "p90": 13895,
+      "p95": 13895,
+      "max": 13895,
+      "mean": 9863
+    },
+    "voiceLatencyMs": {
+      "n": 22,
+      "p50": 513,
+      "p90": 641,
+      "p95": 685,
+      "max": 696,
+      "mean": 533
+    },
+    "voiceEngines": {
+      "sarvam": 37,
+      "polly": 0,
+      "device": 0
+    },
+    "serverLatencyMs": {
+      "n": 22,
+      "p50": 519,
+      "p90": 697,
+      "p95": 6395,
+      "max": 14428,
+      "mean": 1431
+    },
+    "streamTts": true,
+    "firstTokenMs": {
+      "n": 1,
+      "p50": 4604,
+      "p90": 4604,
+      "p95": 4604,
+      "max": 4604,
+      "mean": 4604
+    },
+    "firstAudioMs": {
+      "n": 22,
+      "p50": 507,
+      "p90": 697,
+      "p95": 6392,
+      "max": 14428,
+      "mean": 1407
+    },
+    "tokensPerTurn": {
+      "input": 3474,
+      "output": 90
+    },
+    "costUsdPerMorning": 0.000669,
+    "toolCalls": {
+      "get_weather": 2,
+      "make_deal": 14
+    },
+    "turnsWithTools": 2,
+    "modelCyclesPerAiTurn": 1.5
+  }
+}

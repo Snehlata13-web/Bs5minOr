@@ -1,0 +1,195 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: Bs5MinuteOr - AI family that wakes you up (Node.js + Express + Strands Agents)
+
+Parameters:
+  ModelId:
+    Type: String
+    Default: global.anthropic.claude-haiku-4-5-20251001-v1:0
+    Description: Bedrock model id or inference profile id (a fast model keeps replies snappy)
+  GeminiApiKey:
+    Type: String
+    Default: ""
+    NoEcho: true
+    Description: Optional Gemini API key. When set, Mummy's brain runs on Gemini instead of Bedrock
+  GeminiModelId:
+    Type: String
+    Default: gemini-3.5-flash-lite
+  SarvamApiKey:
+    Type: String
+    Default: ""
+    NoEcho: true
+    Description: Optional Sarvam AI key. When set, Mummy speaks with Sarvam Bulbul instead of Polly
+  SarvamSpeaker:
+    Type: String
+    Default: aparna_hi_customer
+  SarvamPapaSpeaker:
+    Type: String
+    Default: shubh_hi_customer
+  MummyVoice:
+    Type: String
+    Default: Kiara/generative
+    Description: Polly voice for Mummy as VoiceId/engine (generative is the most natural)
+  PapaVoice:
+    Type: String
+    Default: Aditi/standard
+    Description: Polly voice for Papa as VoiceId/engine
+
+Globals:
+  Function:
+    Runtime: nodejs22.x
+    Architectures: [arm64]
+    MemorySize: 1024
+    Timeout: 29
+
+Resources:
+  MorningsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - { AttributeName: userId, AttributeType: S }
+        - { AttributeName: startedAt, AttributeType: S }
+      KeySchema:
+        - { AttributeName: userId, KeyType: HASH }
+        - { AttributeName: startedAt, KeyType: RANGE }
+
+  FamilyApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      # The API is public (the app has no login), so throttle it to cap Bedrock spend.
+      DefaultRouteSettings:
+        ThrottlingBurstLimit: 20
+        ThrottlingRateLimit: 10
+      CorsConfiguration:
+        AllowOrigins: ["*"]
+        AllowMethods: [GET, POST, OPTIONS]
+        AllowHeaders: [content-type]
+
+  FamilyFunction:
+    Type: AWS::Serverless::Function
+    # One bundled file: much smaller package and faster cold starts than shipping node_modules.
+    Metadata:
+      BuildMethod: esbuild
+      BuildProperties:
+        Format: esm
+        Target: node22
+        Platform: node
+        Minify: true
+        Sourcemap: false
+        EntryPoints: [src/lambda.js]
+        OutExtension: [.js=.mjs]
+        Banner:
+          - js=import { createRequire } from 'module'; const require = createRequire(import.meta.url);
+    Properties:
+      CodeUri: ./
+      Handler: lambda.handler
+      Environment:
+        Variables:
+          BS5_TABLE: !Ref MorningsTable
+          BS5_MODEL_ID: !Ref ModelId
+          BS5_GEMINI_API_KEY: !Ref GeminiApiKey
+          BS5_GEMINI_MODEL_ID: !Ref GeminiModelId
+          BS5_AWS_REGION: !Ref AWS::Region
+          BS5_SARVAM_API_KEY: !Ref SarvamApiKey
+          BS5_SARVAM_SPEAKER: !Ref SarvamSpeaker
+          BS5_SARVAM_PAPA_SPEAKER: !Ref SarvamPapaSpeaker
+          BS5_MUMMY_VOICE: !Ref MummyVoice
+          BS5_PAPA_VOICE: !Ref PapaVoice
+      Policies:
+        - DynamoDBCrudPolicy: { TableName: !Ref MorningsTable }
+        - Statement:
+            - Effect: Allow
+              Action: [bedrock:InvokeModel, bedrock:InvokeModelWithResponseStream]
+              Resource: "*"
+            - Effect: Allow
+              Action: [polly:SynthesizeSpeech]
+              Resource: "*"
+      Events:
+        Start: { Type: HttpApi, Properties: { ApiId: !Ref FamilyApi, Path: /start, Method: POST } }
+        Talk: { Type: HttpApi, Properties: { ApiId: !Ref FamilyApi, Path: /talk, Method: POST } }
+        History: { Type: HttpApi, Properties: { ApiId: !Ref FamilyApi, Path: /history, Method: GET } }
+        Status: { Type: HttpApi, Properties: { ApiId: !Ref FamilyApi, Path: /status, Method: GET } }
+
+  FamilyFunctionLogs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub /aws/lambda/${FamilyFunction}
+      RetentionInDays: 7
+
+  # Turn telemetry (one JSON log line per turn) becomes CloudWatch metrics under the Bs5MinuteOr namespace.
+  TurnLatencyMetric:
+    Type: AWS::Logs::MetricFilter
+    Properties:
+      LogGroupName: !Ref FamilyFunctionLogs
+      FilterPattern: '{ $.event = "turn" }'
+      MetricTransformations:
+        - { MetricNamespace: Bs5MinuteOr, MetricName: TurnLatencyMs, MetricValue: $.latencyMs, Unit: Milliseconds }
+
+  BrainLatencyMetric:
+    Type: AWS::Logs::MetricFilter
+    Properties:
+      LogGroupName: !Ref FamilyFunctionLogs
+      FilterPattern: '{ $.event = "turn" && $.attempts >= 1 }'
+      MetricTransformations:
+        - { MetricNamespace: Bs5MinuteOr, MetricName: BrainLatencyMs, MetricValue: $.brainMs, Unit: Milliseconds }
+
+  # Spend and size per turn, so cost per morning can be graphed and alarmed on like latency.
+  TurnCostMetric:
+    Type: AWS::Logs::MetricFilter
+    Properties:
+      LogGroupName: !Ref FamilyFunctionLogs
+      FilterPattern: '{ $.event = "turn" && $.attempts >= 1 }'
+      MetricTransformations:
+        - { MetricNamespace: Bs5MinuteOr, MetricName: TurnCostUsd, MetricValue: $.costUsd, Unit: None }
+
+  TurnTokensMetric:
+    Type: AWS::Logs::MetricFilter
+    Properties:
+      LogGroupName: !Ref FamilyFunctionLogs
+      FilterPattern: '{ $.event = "turn" && $.attempts >= 1 }'
+      MetricTransformations:
+        - { MetricNamespace: Bs5MinuteOr, MetricName: TurnInputTokens, MetricValue: $.inputTokens, Unit: Count }
+
+  FirstAudioMetric:
+    Type: AWS::Logs::MetricFilter
+    Properties:
+      LogGroupName: !Ref FamilyFunctionLogs
+      FilterPattern: '{ $.event = "turn" && $.firstAudioMs >= 0 }'
+      MetricTransformations:
+        - { MetricNamespace: Bs5MinuteOr, MetricName: FirstAudioMs, MetricValue: $.firstAudioMs, Unit: Milliseconds }
+
+  AiFallbackMetric:
+    Type: AWS::Logs::MetricFilter
+    Properties:
+      LogGroupName: !Ref FamilyFunctionLogs
+      FilterPattern: '{ $.event = "turn" && ($.fallback = "ai_error" || $.fallback = "unspeakable" || $.fallback = "ai_disabled_after_errors") }'
+      MetricTransformations:
+        - { MetricNamespace: Bs5MinuteOr, MetricName: AiFallbacks, MetricValue: "1", DefaultValue: 0, Unit: Count }
+
+  DistressReplyMetric:
+    Type: AWS::Logs::MetricFilter
+    Properties:
+      LogGroupName: !Ref FamilyFunctionLogs
+      FilterPattern: '{ $.event = "turn" && ($.source = "guardrail" || $.source = "model_flag") }'
+      MetricTransformations:
+        - { MetricNamespace: Bs5MinuteOr, MetricName: DistressReplies, MetricValue: "1", DefaultValue: 0, Unit: Count }
+
+  AiFallbackAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmDescription: The AI brain keeps failing and mornings are running on the offline family
+      Namespace: Bs5MinuteOr
+      MetricName: AiFallbacks
+      Statistic: Sum
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 5
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+Outputs:
+  ApiUrl:
+    Description: Goes into app/.env as EXPO_PUBLIC_API_URL (deploy.sh does this for you)
+    Value: !Sub https://${FamilyApi}.execute-api.${AWS::Region}.amazonaws.com
+  TableName:
+    Value: !Ref MorningsTable

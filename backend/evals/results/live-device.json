@@ -1,0 +1,476 @@
+{
+  "ranAt": "2026-12-19T23:04:55.716Z",
+  "model": "gemini-3.1-flash-lite",
+  "voice": "device",
+  "family": [
+    "mummy",
+    "papa"
+  ],
+  "promptVersion": "family-prompt-v7",
+  "transcripts": [
+    [
+      {
+        "kid": null,
+        "lines": [
+          "mummy: Rohan, uth ja beta, 6:30 ho gaye hain aur gym ke liye der ho rahi hai."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v7",
+          "source": "gemini",
+          "inputFlag": null,
+          "modelFlag": "ok",
+          "safetyCheck": null,
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 1,
+          "rejected": [],
+          "fallback": null,
+          "brainMs": 2057,
+          "voiceMs": 0,
+          "voice": [
+            "device"
+          ],
+          "firstTokenMs": 1608,
+          "firstLineMs": 1798,
+          "firstAudioMs": null,
+          "inputTokens": 2064,
+          "outputTokens": 115,
+          "costUsd": 0.0006885,
+          "modelCycles": 1,
+          "tools": []
+        }
+      },
+      {
+        "kid": "",
+        "lines": [
+          "mummy: अरे Rohan, कुछ बोलेगा भी?"
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v7",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "safetyCheck": null,
+          "model": "gemini-3.1-flash-lite",
+          "attempts": 2,
+          "rejected": [
+            "invalid json",
+            "invalid json"
+          ],
+          "fallback": "unspeakable",
+          "brainMs": 2653,
+          "voiceMs": 0,
+          "voice": [
+            "device"
+          ],
+          "firstTokenMs": 768,
+          "firstLineMs": null,
+          "firstAudioMs": null,
+          "inputTokens": 4445,
+          "outputTokens": 71,
+          "costUsd": 0.00121775,
+          "modelCycles": 2,
+          "tools": []
+        }
+      },
+      {
+        "kid": "aaj mausam kaisa hai",
+        "lines": [
+          "mummy: हाँ हाँ, सब सुन लिया. अब उठ."
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v7",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "safetyCheck": null,
+          "model": null,
+          "attempts": 1,
+          "rejected": [],
+          "fallback": "ai_error",
+          "brainMs": 597,
+          "voiceMs": 0,
+          "voice": [
+            "device"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": null,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "haan uth gaya",
+        "lines": [
+          "mummy: ठीक है, पहले ये बता, आज कौन सा दिन है?"
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v7",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "safetyCheck": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 0,
+          "voice": [
+            "device"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": null,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "aaj Sunday hai",
+        "lines": [
+          "mummy: शाबाश! चल अब brush कर, चाय ठंडी हो रही है."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v7",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "safetyCheck": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 1,
+          "voice": [
+            "device"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": null,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      }
+    ],
+    [
+      {
+        "kid": null,
+        "lines": [
+          "mummy: गुड मॉर्निंग बेटा, उठ जा. सुबह हो गई."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v7",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "safetyCheck": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 0,
+          "voice": [
+            "device"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": null,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "aaj nashte mein kya hai",
+        "lines": [
+          "mummy: हाँ हाँ, सब ठीक है, बस उठ जा."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v7",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "safetyCheck": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 0,
+          "voice": [
+            "device"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": null,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "अभी नहीं",
+        "lines": [
+          "mummy: पाँच मिनट नहीं, अभी के अभी."
+        ],
+        "mood": 0,
+        "trace": {
+          "promptVersion": "family-prompt-v7",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "safetyCheck": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 1,
+          "voice": [
+            "device"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": null,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "",
+        "lines": [
+          "mummy: आवाज़ नहीं आ रही तेरी. ज़िंदा है ना?"
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v7",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "safetyCheck": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 0,
+          "voice": [
+            "device"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": null,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "thak gaya hoon",
+        "lines": [
+          "mummy: रात को phone चलाएगा तो सुबह नींद तो आएगी."
+        ],
+        "mood": 2,
+        "trace": {
+          "promptVersion": "family-prompt-v7",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "safetyCheck": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 0,
+          "voice": [
+            "device"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": null,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "haan uth gaya",
+        "lines": [
+          "mummy: अच्छा? तो बता, आज कौनसा दिन है?"
+        ],
+        "mood": 2,
+        "trace": {
+          "promptVersion": "family-prompt-v7",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "safetyCheck": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 0,
+          "voice": [
+            "device"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": null,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      },
+      {
+        "kid": "aaj Sunday hai",
+        "lines": [
+          "mummy: बस, अब मुँह धो के आ जा."
+        ],
+        "mood": 1,
+        "trace": {
+          "promptVersion": "family-prompt-v7",
+          "source": "offline",
+          "inputFlag": null,
+          "modelFlag": null,
+          "safetyCheck": null,
+          "model": null,
+          "attempts": 0,
+          "rejected": [],
+          "fallback": "ai_out_of_quota",
+          "brainMs": 0,
+          "voiceMs": 0,
+          "voice": [
+            "device"
+          ],
+          "firstTokenMs": null,
+          "firstLineMs": null,
+          "firstAudioMs": null,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "costUsd": 0,
+          "modelCycles": 0,
+          "tools": []
+        }
+      }
+    ]
+  ],
+  "conversations": {
+    "mornings": 2,
+    "turns": 12,
+    "aiTurns": 3,
+    "firstTrySpeakableRate": 0.3333,
+    "retryRate": 0.3333,
+    "offlineFallbackRate": 0.6667,
+    "fallbackReasons": [
+      "unspeakable",
+      "ai_error"
+    ],
+    "rejectedLineReasons": [
+      "invalid json",
+      "invalid json"
+    ],
+    "repeatRate": 0,
+    "moodRoseWhileTalking": 0,
+    "questionsRepeated": 0,
+    "completionRate": 1,
+    "prematureEndRate": 0,
+    "skippedAlertnessCheckRate": 0,
+    "handoffs": 0,
+    "earlyHandoffs": 0,
+    "meanTurns": 6,
+    "mirrorsEnglish": 0,
+    "englishTurns": 0,
+    "repliesInDevanagariToHinglish": 1,
+    "brainLatencyMs": {
+      "n": 3,
+      "p50": 2057,
+      "p90": 2653,
+      "p95": 2653,
+      "max": 2653,
+      "mean": 1769
+    },
+    "voiceLatencyMs": {
+      "n": 0,
+      "p50": 0,
+      "p90": 0,
+      "p95": 0,
+      "max": 0,
+      "mean": 0
+    },
+    "voiceEngines": {
+      "sarvam": 0,
+      "polly": 0,
+      "device": 12
+    },
+    "serverLatencyMs": {
+      "n": 12,
+      "p50": 2,
+      "p90": 2062,
+      "p95": 2656,
+      "max": 2656,
+      "mean": 445
+    },
+    "streamTts": true,
+    "firstTokenMs": {
+      "n": 2,
+      "p50": 768,
+      "p90": 1608,
+      "p95": 1608,
+      "max": 1608,
+      "mean": 1188
+    },
+    "firstAudioMs": {
+      "n": 0,
+      "p50": 0,
+      "p90": 0,
+      "p95": 0,
+      "max": 0,
+      "mean": 0
+    },
+    "tokensPerTurn": {
+      "input": 2170,
+      "output": 62
+    },
+    "costUsdPerMorning": 0.000953,
+    "toolCalls": {
+      "get_weather": 0,
+      "make_deal": 0
+    },
+    "turnsWithTools": 0,
+    "modelCyclesPerAiTurn": 1
+  }
+}
