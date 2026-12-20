@@ -1,0 +1,98 @@
+{
+  "expo": {
+    "name": "Bs5MinuteOr",
+    "slug": "bs5minuteor",
+    "scheme": "bs5minuteor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#110F17",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.bs5minuteor.app",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "audio"
+        ],
+        "NSSpeechRecognitionUsageDescription": "Tumhare bahane samajhne ke liye speech recognition chahiye.",
+        "NSMicrophoneUsageDescription": "Family ko tumhari awaaz sunni hai taaki woh tumhe utha sake."
+      }
+    },
+    "android": {
+      "package": "com.bs5minuteor.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#110F17",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.USE_FULL_SCREEN_INTENT",
+        "android.permission.VIBRATE",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Family ko tumhari awaaz sunni hai taaki woh tumhe utha sake.",
+          "speechRecognitionPermission": "Tumhare bahane samajhne ke liye speech recognition chahiye.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox"
+          ]
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Family ko tumhari awaaz sunni hai taaki woh tumhe utha sake."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "sounds": [
+            "./assets/sounds/ring.wav"
+          ],
+          "color": "#C8FF2E"
+        }
+      ],
+      "expo-font",
+      "expo-router",
+      "expo-asset",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "cefccee6-2ff2-490c-9932-08a13925f649"
+      }
+    },
+    "owner": "sneh1308"
+  }
+}
